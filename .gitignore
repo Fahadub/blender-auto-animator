@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Blender
+*.blend
+*.blend1
+*.blend2
+
+# Models / textures (the repository is code only)
+*.glb
+*.gltf
+*.bin
+*.fbx
+*.obj
+*.stl
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tga
+*.exr
+*.hdr
+
+# Logs and temp
+*.log
+*.tmp
